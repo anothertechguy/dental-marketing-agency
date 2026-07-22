@@ -1,0 +1,427 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ease-luxe: cubic-bezier(.22, 1, .36, 1);
+  --gold-foil: linear-gradient(
+    100deg,
+    #8a6a22 0%,
+    #b8912f 22%,
+    #e7c878 42%,
+    #f4e3ad 52%,
+    #d8b45e 62%,
+    #a9822f 82%,
+    #7c5e22 100%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  /* faint warm depth so the ivory never reads as flat printer-paper.
+     Kept non-fixed and no-repeat to avoid scroll-repaint jank. */
+  background-color: #fbf8f2;
+  background-image:
+    radial-gradient(120% 70% at 85% 0%, rgba(216, 180, 94, 0.1), transparent 55%),
+    radial-gradient(80% 50% at -10% 8%, rgba(169, 130, 47, 0.05), transparent 50%);
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+
+/* refined optical detailing for the serif display face */
+.font-serif {
+  font-feature-settings: 'liga' 1, 'dlig' 1, 'calt' 1;
+}
+
+::selection {
+  background: rgba(169, 130, 47, 0.22);
+  color: #141210;
+}
+
+/* ── Metallic gold foil text ─────────────────────────────── */
+.foil {
+  background: var(--gold-foil);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* ── Gradient gold hairline ──────────────────────────────── */
+.gold-rule {
+  height: 1px;
+  border: 0;
+  background: linear-gradient(90deg, transparent, rgba(169, 130, 47, 0.6), transparent);
+}
+
+/* ── Luxe primary button: light-sweep sheen on hover ─────── */
+.btn-lux {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 0.5s var(--ease-luxe), box-shadow 0.5s var(--ease-luxe),
+    background-color 0.5s var(--ease-luxe), color 0.5s var(--ease-luxe);
+}
+.btn-lux::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(244, 227, 173, 0.5),
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+  transform: translateX(-160%) skewX(-20deg);
+  z-index: -1;
+}
+.btn-lux:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px -18px rgba(20, 18, 16, 0.55);
+}
+.btn-lux:hover::after {
+  animation: sheen 0.9s var(--ease-luxe);
+}
+
+/* ── Luxe card: soft lift + gold edge on hover ───────────── */
+.card-lux {
+  transition: transform 0.55s var(--ease-luxe), box-shadow 0.55s var(--ease-luxe),
+    border-color 0.55s var(--ease-luxe);
+}
+.card-lux:hover {
+  transform: translateY(-6px);
+  border-color: rgba(169, 130, 47, 0.5);
+  box-shadow: 0 0 0 1px rgba(169, 130, 47, 0.2), 0 34px 60px -32px rgba(20, 18, 16, 0.4);
+}
+
+/* ── Dark-luxe hero: aurora wash, floating light orbs, film grain ─ */
+.hero-aurora {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(55% 65% at 78% 8%, rgba(216, 180, 94, 0.17), transparent 62%),
+    radial-gradient(45% 55% at 8% 88%, rgba(169, 130, 47, 0.13), transparent 60%),
+    radial-gradient(38% 42% at 50% 45%, rgba(244, 227, 173, 0.05), transparent 70%);
+}
+.hero-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(46px);
+  pointer-events: none;
+  animation: orbFloat 16s ease-in-out infinite alternate;
+}
+.orb-1 {
+  width: 360px;
+  height: 360px;
+  top: -90px;
+  right: 6%;
+  background: radial-gradient(circle at 35% 30%, rgba(216, 180, 94, 0.4), rgba(169, 130, 47, 0.12) 58%, transparent 75%);
+}
+.orb-2 {
+  width: 240px;
+  height: 240px;
+  bottom: -60px;
+  left: 3%;
+  background: radial-gradient(circle at 60% 40%, rgba(244, 227, 173, 0.26), transparent 68%);
+  animation-delay: -7s;
+  animation-duration: 20s;
+}
+@keyframes orbFloat {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(26px, 34px, 0) scale(1.09); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orb { animation: none; }
+}
+
+/* ── Champagne glow for LIGHT sections (layers over bg-color) ─ */
+.section-glow {
+  background-image:
+    radial-gradient(52% 46% at 90% 0%, rgba(216, 180, 94, 0.13), transparent 62%),
+    radial-gradient(42% 38% at 0% 100%, rgba(169, 130, 47, 0.09), transparent 60%);
+}
+
+/* ── Giant foil watermark glyphs behind section content ─ */
+.watermark {
+  position: absolute;
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 0.8;
+  letter-spacing: -0.03em;
+  pointer-events: none;
+  user-select: none;
+  background: var(--gold-foil);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  opacity: 0.14;
+}
+
+/* ── Pearl sheen: porcelain-like light sweep across white cards ─ */
+.pearl-sheen {
+  position: relative;
+  overflow: hidden;
+}
+.pearl-sheen::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.85), rgba(235, 217, 168, 0.35), transparent);
+  transform: translateX(-190%) skewX(-18deg);
+  pointer-events: none;
+}
+.pearl-sheen:hover::after {
+  animation: sheen 1s var(--ease-luxe);
+}
+
+/* ── Gold corner ticks that grow on hover ─ */
+.corner-frame::before,
+.corner-frame::after {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  border-color: rgba(169, 130, 47, 0.5);
+  border-style: solid;
+  transition: width 0.5s var(--ease-luxe), height 0.5s var(--ease-luxe), border-color 0.5s var(--ease-luxe);
+}
+.corner-frame::before {
+  top: 10px;
+  left: 10px;
+  border-width: 1px 0 0 1px;
+}
+.corner-frame::after {
+  bottom: 10px;
+  right: 10px;
+  border-width: 0 1px 1px 0;
+}
+.corner-frame:hover::before,
+.corner-frame:hover::after {
+  width: 36px;
+  height: 36px;
+  border-color: rgba(169, 130, 47, 0.95);
+}
+
+/* ── Gilded medallion: machined gold disc for icons/numerals ─ */
+.gilded {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 28%, #f4e3ad, #d8b45e 45%, #a9822f 80%, #7c5e22);
+  color: #141210;
+  box-shadow:
+    0 0 0 1px rgba(169, 130, 47, 0.45),
+    0 6px 14px -6px rgba(20, 18, 16, 0.4),
+    inset 0 1px 2px rgba(255, 255, 255, 0.55);
+  transition: transform 0.5s var(--ease-luxe), box-shadow 0.5s var(--ease-luxe);
+}
+.group:hover .gilded,
+a:hover .gilded {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow:
+    0 0 0 1px rgba(169, 130, 47, 0.7),
+    0 10px 20px -8px rgba(169, 130, 47, 0.55),
+    inset 0 1px 2px rgba(255, 255, 255, 0.55);
+}
+
+/* ── 3D aura: soft color-blur glow floating behind an element ─ */
+.aura {
+  position: relative;
+}
+.aura::before {
+  content: '';
+  position: absolute;
+  inset: -14px -18px -26px -18px;
+  z-index: -1;
+  border-radius: 32px;
+  background:
+    radial-gradient(60% 55% at 28% 20%, rgba(216, 180, 94, 0.4), transparent 65%),
+    radial-gradient(55% 50% at 75% 80%, rgba(169, 130, 47, 0.28), transparent 65%),
+    radial-gradient(45% 45% at 65% 30%, rgba(42, 35, 32, 0.18), transparent 70%);
+  filter: blur(26px);
+  opacity: 0.8;
+  transition: opacity 0.6s var(--ease-luxe), transform 0.6s var(--ease-luxe);
+}
+.aura:hover::before {
+  opacity: 1;
+  transform: scale(1.04);
+}
+/* variant for use on dark sections */
+.aura-dark::before {
+  background:
+    radial-gradient(60% 55% at 30% 20%, rgba(216, 180, 94, 0.5), transparent 65%),
+    radial-gradient(55% 50% at 75% 80%, rgba(244, 227, 173, 0.22), transparent 65%);
+}
+
+/* ── Foil shimmer: gold sweeps across foil text when its section reveals ─ */
+@keyframes foilShimmer {
+  from { background-position: 200% center; }
+  to { background-position: 0% center; }
+}
+[data-reveal][data-in='true'] .foil,
+.hero-stagger .foil {
+  animation: foilShimmer 1.8s var(--ease-luxe) 0.15s both;
+}
+
+/* ── Hero entrance: children cascade up on first paint ─ */
+.hero-stagger > * {
+  animation: heroUp 0.9s var(--ease-luxe) both;
+}
+.hero-stagger > *:nth-child(1) { animation-delay: 0.05s; }
+.hero-stagger > *:nth-child(2) { animation-delay: 0.16s; }
+.hero-stagger > *:nth-child(3) { animation-delay: 0.27s; }
+.hero-stagger > *:nth-child(4) { animation-delay: 0.38s; }
+.hero-stagger > *:nth-child(5) { animation-delay: 0.49s; }
+@keyframes heroUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── 3D tilt wrapper (driven by components/Tilt.jsx) ─ */
+.tilt {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.7s var(--ease-luxe);
+}
+.tilt.tilting {
+  transition: transform 0.12s ease-out;
+}
+.tilt-glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    340px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(244, 227, 173, 0.22),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-luxe);
+}
+.tilt:hover .tilt-glare {
+  opacity: 1;
+}
+
+/* ── Marquee: pause on hover so items can be read ─ */
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aura::before { transition: none; }
+  .tilt { transition: none !important; transform: none !important; }
+  .hero-stagger > * { animation: none; }
+  [data-reveal='true'] .foil, .hero-stagger .foil { animation: none; }
+}
+
+/* ── Luxe link: gold underline that wipes in from the left ─ */
+.link-lux {
+  position: relative;
+}
+.link-lux::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, #a9822f, #e7c878);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease-luxe);
+}
+.link-lux:hover::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* scroll-reveal utility, toggled by useReveal hook adding data-in="true".
+   Gated on html.js (set inline in index.html) so content is NEVER hidden
+   when JS is unavailable, blocked, or still loading — the animation is an
+   enhancement, not a dependency. */
+html.js [data-reveal][data-in='false'] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+html.js [data-reveal] {
+  transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
+/* accordion caret rotation */
+details[open] summary .caret {
+  transform: rotate(45deg);
+}
+
+/* custom range slider — machined gold thumb on a fine dark track */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #a9822f, rgba(20, 18, 16, 0.85));
+  outline: none;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: radial-gradient(circle at 32% 28%, #f4e3ad, #d8b45e 42%, #a9822f 78%, #7c5e22);
+  border: 3px solid #fbf8f2;
+  box-shadow: 0 0 0 1px rgba(169, 130, 47, 0.7), 0 4px 10px -2px rgba(20, 18, 16, 0.4);
+  transition: transform 0.35s var(--ease-luxe), box-shadow 0.35s var(--ease-luxe);
+}
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 1px rgba(169, 130, 47, 0.9), 0 0 0 6px rgba(169, 130, 47, 0.14),
+    0 6px 14px -2px rgba(20, 18, 16, 0.45);
+}
+input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: radial-gradient(circle at 32% 28%, #f4e3ad, #d8b45e 42%, #a9822f 78%, #7c5e22);
+  border: 3px solid #fbf8f2;
+  box-shadow: 0 0 0 1px rgba(169, 130, 47, 0.7);
+}
