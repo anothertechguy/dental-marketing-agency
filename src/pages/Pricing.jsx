@@ -109,6 +109,8 @@ export default function Pricing() {
           <Reveal delay={220}>
             <p className="text-center text-sm text-mut mt-8">
               Ad spend is billed separately and directly to your accounts, which you own. Every tier is month-to-month.
+              Any of our <Link to="/services" className="text-gold font-semibold hover:text-gold-light transition-colors">fourteen systems</Link>{' '}
+              — SEO, reactivation, reputation, brand design, and the rest — can be added to any tier; we&rsquo;ll scope it on the call.
             </p>
           </Reveal>
         </div>

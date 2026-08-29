@@ -51,7 +51,7 @@ export default function Footer() {
             guarantee of revenue or patient volume. Client work shown with permission.
           </p>
           <p className="text-xs text-mut whitespace-nowrap">
-            <Link to="/contact" className="hover:text-gold">Privacy</Link> · <Link to="/contact" className="hover:text-gold">Terms</Link>
+            <Link to="/privacy" className="hover:text-gold">Privacy</Link> · <Link to="/terms" className="hover:text-gold">Terms</Link>
           </p>
         </div>
       </div>

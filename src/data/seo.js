@@ -23,6 +23,8 @@ export const ROUTES = [
   { path: '/team', priority: '0.6', changefreq: 'monthly' },
   { path: '/pricing', priority: '0.8', changefreq: 'monthly' },
   { path: '/contact', priority: '0.7', changefreq: 'monthly' },
+  { path: '/privacy', priority: '0.2', changefreq: 'yearly' },
+  { path: '/terms', priority: '0.2', changefreq: 'yearly' },
   { path: '/blog', priority: '0.7', changefreq: 'weekly' },
   ...POSTS.map((p) => ({
     path: `/blog/${p.slug}`,

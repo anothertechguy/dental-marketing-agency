@@ -215,8 +215,8 @@ export const FAQS = [
     a: 'Established dental and medical practices with a team and patient base in place. If you’re doing meaningful revenue and have open chair time, we can move quickly. We’re not the right fit for a brand-new practice looking for a cheap logo.',
   },
   {
-    q: 'Do I have to buy all five services?',
-    a: 'No — but we’ll tell you honestly where the leak is. Running ads into a phone nobody answers wastes your money and our reputation, so we usually fix the front desk before spending a dollar on media.',
+    q: 'Do I have to buy everything you offer?',
+    a: 'No — fourteen systems doesn’t mean fourteen line items on your invoice. We’ll tell you honestly where the leak is and start there. Running ads into a phone nobody answers wastes your money and our reputation, so we usually fix the front desk before spending a dollar on media.',
   },
   {
     q: 'Is Dr. Heavenly affiliated with the agency?',

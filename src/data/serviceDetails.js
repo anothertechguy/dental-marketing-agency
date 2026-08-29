@@ -463,6 +463,7 @@ export const SERVICE_DETAILS = {
       'Posting calendar across Reels, TikTok, Shorts, and Facebook',
       'Scheduling and publishing, managed',
       'Procedure-aligned content mapped to your highest-value services',
+      'Optional: a consented, disclosed AI avatar of your doctor — trained from your real footage — for scaling clips without more camera time',
       'Monthly performance recap: views, saves, profile visits, booking clicks',
     ],
     faqs: [
@@ -476,7 +477,7 @@ export const SERVICE_DETAILS = {
       },
       {
         q: 'Do you use AI to generate the videos?',
-        a: 'We use AI in the edit — captions, cut selection, versioning — but the footage is your real practice and your real team. Synthetic “AI doctor” videos read as fake to patients and to platforms, and we don’t make them.',
+        a: 'In the edit, always — captions, cut selection, versioning. For on-camera content there are two honest paths: your real footage, or a consented AI avatar of your actual doctor, trained from a proper shoot and clearly disclosed. What we never make is generic synthetic “AI doctor” content — fake presenters read as fake to patients and to platforms.',
       },
     ],
     siblingSlugs: ['practice-media', 'social-content'],
