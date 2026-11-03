@@ -56,6 +56,50 @@ Every top complaint maps to a wedge our site already owns:
 - [ ] Keep stat placeholders empty until real SmilesByDrHeavenly.com measurements land.
 - [ ] SEO infrastructure (prerender, JSON-LD, sitemap, OG) — the actual ranking lever. _In progress._
 
+## Can we win? — re-assessed November 2026
+
+Re-checked the field (Nov 3, 2026). Verdict: **yes, in a definable lane — and
+the market moved *toward* us since July.** Not "biggest agency in the US" by
+headcount against Thrive/Progressive; "the agency a premium practice picks
+when they compare." Three findings:
+
+1. **The field didn't change; the buying criteria did.** Same names lead the
+   (self-published, no-consensus) rankings: Harris & Ward (list updated Oct
+   27, 2026 — still our closest rival), Wonderist, Delmain, Progressive,
+   Thrive, Golden Proportions, LassoMD. But buyer-advice content now
+   explicitly tells dentists to demand **cost-per-accepted-case reporting and
+   ownership of website/phone/ad accounts before signing** — which is
+   word-for-word our positioning. Thrive's own ranking methodology now scores
+   "AI search visibility." The market's checklist converged on our wedges.
+2. **The AI-receptionist wedge is commoditizing as a *product*, not as a
+   *system*.** 15+ platforms now sell AI receptionists direct to practices
+   (vs. a handful in early 2026); ADA HPI reports 43.3% of dentists use AI
+   for at least one task; a separate survey has 32% using at least one AI
+   tool with 38% considering. Implication: "we have an AI receptionist" stops
+   differentiating in 2027. "We wire the AI into the ads, the tracking, and
+   the recall loop, and report one number" still does — and practices that
+   already bought a standalone AI tool become *easier* sales (integrate and
+   optimize what they have). Pitch adapts; wedge survives.
+3. **AEO/AI-search is now sold as a separate retainer ($1,500–$8,000/mo
+   published; ~$3,500 modal).** Validates the GEO bet — and hands us a
+   transparency play: we bundle answer-engine structure into SEO/websites by
+   default and say out loud that the separate-retainer version is mostly
+   repackaging. (Blog post published Nov 2026 making exactly this argument.)
+
+**The two assets nobody in the field can copy:** a celebrity-practice
+portfolio piece with real reach behind it, and a founder who can publish
+pricing because the unit economics are built on a modern white-label stack
+instead of 2015-era headcount. **The honest risk is not competition — it's
+delivery capacity** (solo founder + white-label bench). Mitigation stands:
+sell Core first, cap onboarding ~5/mo, snapshot everything.
+
+Nov 2026 sources: [Harris & Ward top-5 (upd. Oct 27, 2026)](https://harrisandward.com/top-5-dental-marketing-agencies/) ·
+[Thrive's 2026 methodology](https://thriveagency.com/news/best-dental-digital-marketing-agencies/) ·
+[AI-receptionist platform count](https://orthia.io/blog/dental-ai-receptionist-competition) ·
+[AI adoption surveys](https://www.chairsideadvisors.com/resources/ai-in-dental-practices) ·
+[AEO retainer ranges](https://openlens.com/blog/en/aeo-pricing-dental-2026) ·
+[retainer ranges late 2026](https://www.dentalti.com/post/dental-marketing-agency-cost-own-your-system)
+
 ## Sources
 
 - [LassoMD — Top 5 Dental Marketing Agencies](https://www.lassomd.com/blog/the-top-5-dental-marketing-agencies)

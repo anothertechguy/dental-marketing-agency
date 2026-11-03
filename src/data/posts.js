@@ -12,6 +12,57 @@
 
 export const POSTS = [
   {
+    slug: 'year-end-benefits-rush',
+    title: 'The year-end benefits rush: dentistry’s best marketing season',
+    description:
+      'Most dental insurance maximums expire December 31 and don’t roll over. The practices that remind patients now fill December; the ones that don’t donate that production to whoever did.',
+    date: '2026-11-03',
+    author: 'My Million Dollar Practice',
+    readMin: 5,
+    tags: ['Seasonal', 'Patient reactivation'],
+    body: [
+      { type: 'p', text: 'Every January, practices look at December’s schedule and wonder where the patients went. The honest answer: their benefits expired quietly, nobody reminded them, and the insurance money they’d already paid for went back to the carrier. The last eight weeks of the year are the closest thing dentistry has to a built-in marketing season — and most practices let it pass in silence.' },
+      { type: 'h2', text: 'Why December is different' },
+      { type: 'p', text: 'Most dental plans run on a calendar year: annual maximums — commonly in the $1,000–$2,000 range — reset on December 31, and whatever a patient didn’t use is simply gone. FSA dollars behave the same way. That gives a patient with an unfinished treatment plan a real, honest deadline: the crown costs them hundreds less in November than it will in January, because this year’s benefits are still on the table.' },
+      { type: 'quote', text: 'A benefits reminder isn’t a promotion. It’s telling patients about money that’s already theirs — before it disappears.' },
+      { type: 'h2', text: 'Who to contact, in order' },
+      { type: 'ul', items: [
+        'Patients with diagnosed, unscheduled treatment — the crown or filling that never got booked. Highest value, easiest conversation.',
+        'Patients with remaining benefits and no visit since spring — a hygiene recall with a deadline attached.',
+        'Families who haven’t scheduled the kids — one text can fill three chairs.',
+        'FSA holders — their deadline is even harder than the insurance one.',
+      ] },
+      { type: 'h2', text: 'How to run it without the front desk drowning' },
+      { type: 'p', text: 'This is exactly what automated reactivation is for: segment the list from your practice software, lead with short personal texts — which get read at rates email never will — follow with email, and reserve the phone for high-value unfinished treatment. Each message carries a direct booking link, so a “yes” becomes an appointment without a phone call. Start in early November; by mid-December you’re booking January.' },
+      { type: 'p', text: 'One warning from the other side of this: don’t run the campaign if the schedule can’t absorb it. An end-of-year rush into a fully-booked December just creates frustrated patients. Check capacity first, then open the tap to match.' },
+    ],
+  },
+  {
+    slug: 'your-next-patient-will-ask-an-ai-first',
+    title: 'Your next patient will ask an AI before they ask Google',
+    description:
+      'Patients increasingly ask ChatGPT and Google’s AI Overviews to recommend a dentist. Here’s what actually makes a practice show up in those answers — and why it shouldn’t cost you a separate retainer.',
+    date: '2026-11-03',
+    author: 'My Million Dollar Practice',
+    readMin: 5,
+    tags: ['AI search', 'SEO'],
+    body: [
+      { type: 'p', text: 'A growing share of patients never see a traditional search results page. They ask ChatGPT or Perplexity “who’s a good dentist near me for implants,” or they type the question into Google and read the AI Overview at the top — and the handful of practices named in that answer win before anyone scrolls. In 2026 the marketing industry gave this a name — answer-engine optimization — and started selling it hard.' },
+      { type: 'h2', text: 'What actually gets a practice cited' },
+      { type: 'p', text: 'There’s no secret handshake with the AI engines. They pull from the same signals that good local SEO has always built — they just weight structure and consistency more heavily. In practice, being citable comes down to a short list:' },
+      { type: 'ul', items: [
+        'Clean structured data (schema markup) that tells machines exactly who you are, where you are, and what you do.',
+        'A complete, active Google Business Profile with steady review volume — the single strongest local signal.',
+        'Procedure pages that answer real questions in plain language, because answer engines quote pages that read like answers.',
+        'Consistent name, address, and phone details everywhere your practice appears.',
+      ] },
+      { type: 'quote', text: 'AI search visibility isn’t a new service. It’s what good SEO looks like now.' },
+      { type: 'h2', text: 'The retainer trap to watch for' },
+      { type: 'p', text: 'Agencies have started selling “AEO” as its own line item — published retainers run roughly $1,500 to $8,000 a month on top of regular SEO. Here’s our honest take: for a local dental practice, that’s mostly a repackaging. The work that earns AI citations is the same schema, profile, review, and content work a serious SEO program already does. Ask any agency pitching a separate AI-search retainer what, specifically, is in it that their SEO scope doesn’t already cover — and watch the answer carefully.' },
+      { type: 'p', text: 'We build answer-engine structure into every website and SEO engagement by default, because where patients look next shouldn’t cost extra. If your practice doesn’t show up when you ask ChatGPT about dentists in your town, that’s a fixable problem — and fixing it starts with the unglamorous fundamentals above.' },
+    ],
+  },
+  {
     slug: 'what-a-new-dental-patient-costs-2026',
     title: 'What a new dental patient actually costs in 2026',
     description:
