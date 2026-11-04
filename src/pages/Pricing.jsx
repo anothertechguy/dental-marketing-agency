@@ -43,8 +43,8 @@ export default function Pricing() {
               No hype. Just the math.
             </h1>
             <p className="text-mut text-lg leading-relaxed max-w-[64ch]">
-              Almost no agency in this market will show you a price before a sales call. We will. Typical 2026
-              dental marketing retainers run $1,500 to $10,000+ a month depending on scope, and most serious
+              Almost no agency in this market will show you a price before a sales call. We will. Published dental
+              marketing retainers run $1,500 to $10,000+ a month depending on scope, and most serious
               multi-channel programs land between ${MB.retainerTypicalLow.toLocaleString()} and $
               {MB.retainerTypicalHigh.toLocaleString()}. Ours are below — ad spend and any production travel are
               billed separately and transparently, never buried in the retainer.

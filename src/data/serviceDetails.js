@@ -528,7 +528,7 @@ export const SERVICE_DETAILS = {
       },
       {
         q: 'What is "AI Search" and why does it matter?',
-        a: 'It refers to whether your practice gets recommended when someone asks a tool like ChatGPT or Google’s AI Overview "who’s the best dentist near me." It’s an emerging channel in 2026, alongside traditional local SEO — we build content and structured practice information with this in mind, not as an afterthought.',
+        a: 'It refers to whether your practice gets recommended when someone asks a tool like ChatGPT or Google’s AI Overview "who’s the best dentist near me." It’s now a mainstream channel alongside traditional local SEO — some agencies sell it as a separate retainer. We build content and structured practice information for it by default, because where patients look next shouldn’t cost extra.',
       },
     ],
     siblingSlugs: ['video-content', 'practice-media'],

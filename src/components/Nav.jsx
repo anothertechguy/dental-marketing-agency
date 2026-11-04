@@ -45,15 +45,15 @@ export default function Nav() {
         scrolled ? 'bg-ivory/95 border-gold/25 shadow-luxe' : 'bg-ivory/90 border-hairline'
       }`}
     >
-      <div className="max-w-[1200px] mx-auto px-6 md:px-11 h-[74px] flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3 font-serif font-semibold text-xl tracking-tight text-ink">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-11 h-[74px] flex items-center justify-between gap-4">
+        <Link to="/" className="flex-none whitespace-nowrap flex items-center gap-3 font-serif font-semibold text-xl tracking-tight text-ink">
           <span className="w-8 h-8 rounded-lg flex-none grid place-items-center bg-gradient-to-br from-espresso to-ink text-gold-light font-serif text-base border border-gold">
             M
           </span>
           Million Dollar Practice
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-8 text-[13px] tracking-[.06em] uppercase font-semibold text-mut">
+        <nav className="hidden lg:flex items-center gap-6 xl:gap-8 whitespace-nowrap text-[13px] tracking-[.06em] uppercase font-semibold text-mut">
           {/* SERVICES MEGA DROPDOWN */}
           <div className="relative" onMouseEnter={enterMega} onMouseLeave={leaveMega}>
             <NavLink
@@ -147,7 +147,7 @@ export default function Nav() {
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-5">
+        <div className="hidden lg:flex flex-none items-center gap-5 whitespace-nowrap">
           <Link to="/contact" className="text-xs tracking-[.06em] uppercase font-semibold text-mut hover:text-ink">
             Client Login
           </Link>

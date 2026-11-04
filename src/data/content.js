@@ -232,7 +232,7 @@ export const FAQS = [
   },
   {
     q: 'Do I have to sign a long-term contract?',
-    a: 'No. Month-to-month across the board. In 2026 a 12-month lock-in is the single most common complaint practices have about their last agency — we’d rather earn the renewal every month than force it.',
+    a: 'No. Month-to-month across the board. The single most common complaint practices have about their last agency is a 12-month lock-in — we’d rather earn the renewal every month than force it.',
   },
   {
     q: 'If I ever leave, who owns the website, the domain, and the data?',
